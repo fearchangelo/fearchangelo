@@ -23,7 +23,7 @@ A hands-on agentic AI demo built using **AWS Bedrock**, **Strands**, and **Strea
 
 ## 🏥 **Nurse Certification Assessment — Agentic AI Demo**  
 🔗 **Repo:** https://github.com/fearchangelo/aws-portfolio/tree/main/strands-agent-streamlit-healthcare  
-🌐 **Live Demo:** https://d2i9r4rwutpa0d.cloudfront.net
+🌐 **Live Demo:** https://d1sxy1pf4onbop.cloudfront.net
 
 A hands-on agentic AI demo built using **AWS Bedrock**, **Strands**, and **Streamlit**, showcasing:
 
