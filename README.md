@@ -6,6 +6,9 @@ Cloud Solutions Architect with 15+ years of experience designing **scalable, sec
 
 # 🚀 Featured Projects
 
+
+
+
 ## ✈️ **Travel Picker — Agentic AI Demo**  
 🔗 **Repo:** https://github.com/fearchangelo/aws-portfolio/tree/main/strands-agent-streamlit  
 🌐 **Live Demo:** https://d2i9r4rwutpa0d.cloudfront.net  
@@ -13,6 +16,18 @@ Cloud Solutions Architect with 15+ years of experience designing **scalable, sec
 A hands-on agentic AI demo built using **AWS Bedrock**, **Strands**, and **Streamlit**, showcasing:
 
 - 🤖 Multi-agent workflows and orchestration  
+- 🌍 Scalable architecture with **CloudFront** for global content delivery and **Cognito** for secure authentication  
+- 📦 Containerized deployment using **AWS CDK**  
+
+---
+
+## 🏥 **Nurse Certification Assessment — Agentic AI Demo**  
+🔗 **Repo:** https://github.com/fearchangelo/aws-portfolio/tree/main/strands-agent-streamlit-healthcare  
+🌐 **Live Demo:** https://d2i9r4rwutpa0d.cloudfront.net
+
+A hands-on agentic AI demo built using **AWS Bedrock**, **Strands**, and **Streamlit**, showcasing:
+
+- 🤖 Agentic AI simulation of real-life healthcare scenarios with evaluation of user behavior
 - 🌍 Scalable architecture with **CloudFront** for global content delivery and **Cognito** for secure authentication  
 - 📦 Containerized deployment using **AWS CDK**  
 
