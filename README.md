@@ -20,7 +20,7 @@ Contextual pick advice for Magic: The Gathering drafts. Instead of a fixed pick 
 - Practice against seven bots, then play your deck in an 8-player tournament run by the Forge rules engine on Lambda, with turn-by-turn replays.
 - Serverless on AWS (CDK): CloudFront + S3, API Gateway, Node and Java 21 Lambdas, DynamoDB, Bedrock, with per-visitor and site-wide caps on spend.
 
-### 🧩 Pixel Epidemy: [play it live](https://d2aakn1vwas6fx.cloudfront.net)
+### 🧩 Pixel Epidemy: [play it live](https://d2aakn1vwas6fx.cloudfront.net) · [code](https://github.com/fearchangelo/pixel-epidemy)
 
 A flood-fill puzzle game from 2011, rebuilt in TypeScript, with **real-time multiplayer races** and a **Daily Puzzle with a global leaderboard**.
 
